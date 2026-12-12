@@ -23,11 +23,9 @@ const PALETTE: { emoji: string; color: string }[] = [
 // Built-in groups that ship with the app. Their passcode hashes are compiled
 // in, so they work on every device without any Firestore round-trip.
 //   Shloka group -> member: shloka-2026  · leader: shloka-leader-2026
-//   Arjuna group -> member: arjuna-2026  · leader: arjuna-leader-2026
 const DEFAULT_GROUPS: GroupMeta[] = [
   { id: 'shloka', name: 'Shloka group', emoji: '📿', color: 'var(--teal)',  passcodeHash: '00fbf4fc88eb62a3af1404dae7e3bc49e6a8b244b43e5285dc50dfb72287a048', leaderHash: 'b0d34c865d43baf4e7d2e4fa9d55f9e5b707ef92d1c3990ef0413265f0688e1d', createdAt: 0 },
-  { id: 'arjuna', name: 'Arjuna group', emoji: '🏹', color: 'var(--lilac)', passcodeHash: '901b5561aa56c635f26f2df74157cd92e63458b51e8904cad10caa1b401275ad', leaderHash: '569c69e0f766e917ca6628d1e4342c95cc864ab10dc91a01b55359a9a72c3033', createdAt: 0 },
-];
+  { id: 'arjuna', name: 'Arjuna group', emoji: '🏹', color: 'var(--lilac)', passcodeHash: '72d0ce7e9e74e871d12d3b40b1fb19c701053f75116ae702f012833d0876bda0', leaderHash: '2b7b51d484fae20d03d8849e68f2744830d7a9223d1f819f9fef205f4b814a63', createdAt: 0 },];
 
 const GROUPS_KEY = 'shloka-app:groupsMeta:v1';
 const MEMBER_KEY = 'shloka-app:groupMember:v1';
@@ -270,13 +268,12 @@ let _fb: FirestoreLike | null = null;
 
 // Public Firebase web config — safe to commit. Security comes from Firestore rules.
 const DEFAULT_FIREBASE_CONFIG: Record<string, string> = {
-  apiKey: "AIzaSyDquIjhbPgGeuOe5urtPABTAXYgXmZE7kM",
-  authDomain: "shloka-bdv.firebaseapp.com",
-  projectId: "shloka-bdv",
-  storageBucket: "shloka-bdv.firebasestorage.app",
-  messagingSenderId: "133144906445",
-  appId: "1:133144906445:web:222dc3961d6b4c08d63784",
-  measurementId: "G-NX2NGF1JCD"
+  apiKey: "AIzaSyD8ZmeHvhQiAkGCB7x_Ivq2EISgLdkfAsc",
+  authDomain: "hari-shloka.firebaseapp.com",
+  projectId: "hari-shloka",
+  storageBucket: "hari-shloka.firebasestorage.app",
+  messagingSenderId: "342157595079",
+  appId: "1:342157595079:web:8f1c727891435ff12989e2"
 };
 
 export async function getFirebase(): Promise<FirestoreLike | null> {

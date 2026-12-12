@@ -16,15 +16,11 @@ export interface Session {
 const AUTH_KEY = 'shloka-app:auth:v1';
 
 // ---------------------------------------------------------------------------
-// Admin access codes. Anyone with one of these can create groups and open every
-// group. Share with as many admins as you like. Stored as SHA-256 hashes only.
-//
-//   admin-shloka-2026
-//   admin-master-9009
+// Admin here access codes. Stored as SHA-256 hashes only.
 // ---------------------------------------------------------------------------
 const ADMIN_PASSCODES: string[] = [
   '0755d92dc6907dd1e73f78e9a97863168630a66843857e57fe827d5dc8506973',
-  '17c5b49e39df1bfe50119a440e1d30b4a9ee0a479edd1ebe06c129f28ce940a5',
+  '84a5d204d41f3a45d4a017c678ddda15e9dcc201e8ba6671e5003ab8521dddfa'
 ];
 
 async function sha256Hex(s: string): Promise<string> {
